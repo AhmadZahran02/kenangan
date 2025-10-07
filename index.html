@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenangan Indah</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+      font-family: 'Poppins', sans-serif;
+      color: #222;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 40px;
+      font-size: 2.5em;
+      color: #0d47a1;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    p {
+      font-size: 1.1em;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      width: 280px;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .card img, 
+    .card video {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 1px solid #eee;
+    }
+
+    .caption {
+      padding: 15px;
+      font-style: italic;
+      color: #555;
+      background: linear-gradient(180deg, #f8faff, #e8f1ff);
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.5);
+      font-size: 0.9em;
+      color: #333;
+      border-top: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <h1>❤️‍🔥 Kenangan Indah ❤️‍🔥</h1>
+  <p>Setiap foto dan video menyimpan cerita, dan setiap cerita menyimpan rasa.</p>
+
+  <div class="gallery">
+    <!-- FOTO -->
+    <div class="card">
+      <img src="malang.jpeg" alt="Kenangan 1">
+      <div class="caption">“Tawa di hari itu masih terasa hangat hingga kini.”</div>
+    </div>
+
+    <div class="card">
+      <img src="kelud.jpeg" alt="Kenangan 2">
+      <div class="caption">“Momen sederhana, tapi penuh arti.”</div>
+    </div>
+
+    <div class="card">
+      <img src="pare.jpeg" alt="Kenangan 3">
+      <div class="caption">“Langit malam itu seindah kenangan bersama kalian.”</div>
+    </div>
+
+    <!-- VIDEO -->
+    <div class="card">
+      <video controls>
+        <source src="kenangan.mp4" type="video/mp4">
+        Browser kamu tidak mendukung pemutaran video.
+      </video>
+      <div class="caption">“Gerak dan tawa yang kini hanya bisa dikenang.”</div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 — Kenangan di Pare | Dibuat dengan ❤️
+  </footer>
+</body>
+</html>
